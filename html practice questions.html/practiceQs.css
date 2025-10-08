@@ -1,0 +1,14 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    transition: 0s;
+    margin: 0 auto;
+    transition: margin-top 2s ease-in-out;
+    transform: scale(0.5);
+}
+div:hover{
+    background-color: blue;
+    border-radius: 50% ;
+    margin-top: 200px;
+}
